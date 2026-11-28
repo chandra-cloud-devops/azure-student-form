@@ -32,12 +32,14 @@ PAGE = """
 </form>
  
     <h2>Registered Students</h2>
-<table border="1" cellpadding="8">
+ 
+    <table border="1" cellpadding="8">
 <tr>
 <th>Name</th>
 <th>Email</th>
 <th>Course</th>
 </tr>
+ 
         {% for student in students %}
 <tr>
 <td>{{ student[0] }}</td>
@@ -45,7 +47,9 @@ PAGE = """
 <td>{{ student[2] }}</td>
 </tr>
         {% else %}
-<tr><td colspan="3">No students registered yet.</td></tr>
+<tr>
+<td colspan="3">No students registered yet.</td>
+</tr>
         {% endfor %}
 </table>
 </body>
